@@ -1,2 +1,6 @@
 *.zip
-./data/
+*.jpg
+*.JPG
+*.tif
+.idea/
+.vscode/
