@@ -2,5 +2,9 @@
 *.jpg
 *.JPG
 *.tif
+*.png
+*.csv
 .idea/
 .vscode/
+*.pyc
+__pycache__/
